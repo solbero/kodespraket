@@ -4,9 +4,9 @@ title: Beskriv problemet ditt med én setning
 author: Njord A. Solberg
 ---
 
-Her forleden hadde jeg et problem. Jeg hadde gjort et bruktkjøp på Finn og ønsket å holde tilbake betalingen. Men det viste seg å være umulig fordi varen aldri var blitt registert som sent i Finn sitt system.
+Her forleden hadde jeg et problem. Jeg hadde gjort et bruktkjøp på Finn og ønsket å holde tilbake betalingen. Men det viste seg å være umulig fordi varen aldri var blitt registert som sent i Finns system.
 
-På spør-og-svar-siden til Finn fant jeg ikke en løsning på problemet mitt, men nederst på skjermen var det en knapp. «Hjelp» stod det med vennlige bokstaver over en snakkeboble. Jeg trykket på knappen og ble ønsket velkommen av Gunn, min digitale hjelper. Jeg har prøvd noen av disse samtalerobotene på andre nettsider og ofte har de klart å hjelpe meg. Og i de tilfellene hvor hjelpen uteble, så har det vært enkelt å bli satt over til et menneske.
+På spør-og-svar-siden til Finn fant jeg ikke en løsning på problemet mitt, men nederst på skjermen var det en knapp. «Hjelp» stod det med vennlige bokstaver. Jeg trykket på knappen og ble ønsket velkommen av Gunn, min digitale hjelper. Jeg har prøvd noen av disse samtalerobotene på andre nettsider og ofte har de klart å hjelpe meg. Og i de tilfellene hvor hjelpen uteble, så har det vært enkelt å bli satt over til et menneske.
 
 Lite visste jeg at dette var starten på en digital gjenfortelling av «God dag, mann! – Økseskaft!».
 
@@ -42,7 +42,7 @@ Endelig klarer jeg å nå inn til den lille prosessen som har skapt dette kafkas
 
 «Vennligst beskriv ditt problem med en kort setning.»
 
-> Brudd på samarbeidsprinsippet og de fire konversasjonsnormene vil stort sett resultere i samtalens komplette sammenbrudd.
+> Brudd på samarbeidsprinsippet og de fire konversasjonsnormene vil stort sett resultere i samtalens komplette havari.
 
 Jeg skriver, nesten med med tårer i øynene: «Det var en feil med innsending av kontaktskjemaet, gi meg skjemaet på nytt!»
 
@@ -50,7 +50,7 @@ Jeg skriver, nesten med med tårer i øynene: «Det var en feil med innsending a
 
 «Nei, jeg vil prate med et menneske!!»
 
-Heldigvis blir min bønn hørt og kontaktskjemaet dukker opp igjen på skjermen. Jeg fyller det enda en gang og er ekstra påpasselig med å trykke på riktig knapp for å sende det inn.
+Heldigvis blir min bønn hørt og kontaktskjemaet dukker opp igjen på skjermen. Jeg fyller det inn enda en gang og er ekstra påpasselig med å trykke på riktig knapp for å sende det inn.
 
 «Jeg sender forespørselen din videre! Vent litt mens jeg legger alt inn i systemet vårt…»
 
